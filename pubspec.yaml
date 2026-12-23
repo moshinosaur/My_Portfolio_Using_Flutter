@@ -1,0 +1,42 @@
+
+name: my_portfolio
+description: "A Flutter portfolio project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^2.0.0
+  url_launcher: ^6.3.3
+  font_awesome_flutter: ^11.0.0
+  http: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/baby_ice.jpg
+    - lib/assets/flutter_project.jpg
+    - lib/assets/cafe_management.png
+    - lib/assets/coffee_database.png
+    - lib/assets/java_project.png
+    - lib/assets/myapp.png
+    - lib/assets/java.png
+    - lib/assets/csharp.png
+    - lib/assets/cpp.png
+    - lib/assets/sqlserver.png
+    - lib/assets/dart.png
+    - lib/assets/flutter.png
+    - lib/assets/git.png
