@@ -18,7 +18,7 @@ class ProjectSection extends StatelessWidget {
           'Flutter development',
         ],
         'lib/assets/myapp.png',
-        'https://github.com/moshinosaur/MyInformation',
+        'https://github.com/moshinosaur/My_Portfolio_Using_Flutter/tree/main',
       ),
       CardProject(
         'Café Shop Management System',
