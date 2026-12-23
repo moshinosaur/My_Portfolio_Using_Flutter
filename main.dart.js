@@ -1569,11 +1569,11 @@ awa(a){var s=!1
 if($.b5().gcU()===B.aD||$.b5().gcU()===B.bH)if(a!=null)s=a===".SF Pro Text"||a===".SF Pro Display"||a===".SF UI Text"||a===".SF UI Display"
 return s},
 aCQ(){if(A.aEd())return B.ol
-if($.b5().gcU()===B.aD||$.b5().gcU()===B.bH)return B.I7
+if($.b5().gcU()===B.aD||$.b5().gcU()===B.bH)return B.I8
 throw A.i(A.az("Should only be called on Mac or iOS."))},
 aR3(){if(A.aEd())return B.ol
 if($.b5().gcU()===B.aD||$.b5().gcU()===B.bH)return A.aCQ()
-return B.I3},
+return B.I4},
 aDN(a,b){var s,r,q,p,o=new A.cd("")
 A.aDn(a,o)
 if(!A.awb(a)&&!A.awa(a)){s=b==null
@@ -11502,7 +11502,7 @@ break
 case 4:s=l.a
 s===$&&A.a()
 s=A.bo(s,200)
-r=A.bo(A.a16(l,B.on,B.I9),24)
+r=A.bo(A.a16(l,B.on,B.Ia),24)
 q=A.bo(A.a16(l,B.on,B.IP),32)
 p=A.bo(l.a,10)
 o=A.bo(l.a,12)
@@ -29387,7 +29387,7 @@ p.toString
 p=p>0}else p=!1
 if(p)return q}o=this.a7k(a,b)
 if(o.length===1)return B.b.gX(o)
-for(r=0;r<7;++r){q=A.ayO(o,new A.a2R(B.If[r]))
+for(r=0;r<7;++r){q=A.ayO(o,new A.a2R(B.Ig[r]))
 if(q!=null)return q}return B.b.gX(o)},
 a85(a){var s,r,q
 if(B.hB.ap(a)){s=B.hB.h(0,a)
@@ -31023,7 +31023,7 @@ if(e.b){q=t.f
 d=q.a(q.a(B.bY.fA(a2)).h(0,"data"))
 c=A.cB(d.h(0,"message"))
 if(c!=null&&c.length!==0){b=A.auM(d,"assertiveness")
-e.a.Ty(c,B.I4[b==null?0:b])}}a.eT(a3,B.bY.bX(!0))
+e.a.Ty(c,B.I5[b==null?0:b])}}a.eT(a3,B.bY.bX(!0))
 return
 case"flutter/navigation":q=a.gcQ().b
 p=t.e8
@@ -48657,7 +48657,7 @@ A.ao9.prototype={
 $2(a,b){return this.a.B$.cb(a,this.b)},
 $S:13}
 A.PY.prototype={
-gL_(){return B.Ie},
+gL_(){return B.If},
 U5(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -51714,7 +51714,7 @@ A.aoo.prototype={
 $0(){return A.c([],t.q1)},
 $S:222}
 A.QJ.prototype={
-gL_(){return B.Im},
+gL_(){return B.In},
 U5(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -86467,7 +86467,7 @@ $0(){return this.a.d=this.b},
 $S:0}
 A.Mn.prototype={
 J(a){var s,r=null,q=A.bh(a,B.cy,t.w).w.a.a<700?20:64,p=A.c([B.W0,B.ct,A.ew(r,r,B.t,r,r,new A.cM(B.fI,r,r,A.fM(2),r,r,B.az),r,4,r,r,r,r,56),B.zf,B.Wa,B.lp],t.p)
-for(s=0;s<4;++s)p.push(new A.c2(B.F9,B.In[s],r))
+for(s=0;s<4;++s)p.push(new A.c2(B.F9,B.I1[s],r))
 return A.ew(r,A.fO(new A.ed(B.B5,A.hw(p,B.a1,B.Y,B.bt),r),1,r),B.t,B.j4,r,r,r,r,r,new A.at(q,64,q,64),r,r,1/0)}}
 A.Bm.prototype={
 ac(){return new A.Fz(null,null)}}
@@ -90633,8 +90633,8 @@ B.B7=new A.cM(null,null,B.AX,null,null,null,B.az)
 B.d2=new A.Ce(0,"clamp")
 B.dl=new A.z(1,0.8627450980392157,0.9058823529411765,1,B.e)
 B.j4=new A.z(1,0.9607843137254902,0.9725490196078431,1,B.e)
-B.Il=s([B.dl,B.j4],t.t_)
-B.H5=new A.mh(B.mc,B.mb,B.d2,B.Il,null,null)
+B.Im=s([B.dl,B.j4],t.t_)
+B.H5=new A.mh(B.mc,B.mb,B.d2,B.Im,null,null)
 B.B8=new A.cM(null,null,null,null,null,B.H5,B.az)
 B.B9=new A.cM(B.dl,null,null,null,null,null,B.az)
 B.Ba=new A.r2(0,"fill")
@@ -91050,8 +91050,8 @@ B.QH=new A.pX("Telegram",B.FD,"https://t.me/khemrakcc_fts",null)
 B.G7=new A.d0(61595,"FontAwesomeBrands","font_awesome_flutter",!1)
 B.FE=new A.rV(B.G7)
 B.QG=new A.pX("GitHub",B.FE,"https://github.com/moshinosaur",null)
-B.I6=s([B.QI,B.QH,B.QG],t.p)
-B.XR=new A.uP(B.iq,16,12,B.I6,null)
+B.I7=s([B.QI,B.QH,B.QG],t.p)
+B.XR=new A.uP(B.iq,16,12,B.I7,null)
 B.I0=s([B.FJ,B.fd,B.Wc,B.ct,B.W8,B.Qm,B.XR],t.p)
 B.E2=new A.o5(B.ak,B.Y,B.aC,B.a1,null,B.bU,null,0,B.I0,null)
 B.zN=new A.k(!0,B.am,null,null,null,null,28,B.bh,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -91537,9 +91537,9 @@ B.m4=new A.Fa(0,"named")
 B.An=new A.Fa(1,"anonymous")
 B.HL=s([B.m4,B.An],A.ap("x<Fa>"))
 B.Iy=s([0.41233895,0.35762064,0.18051042],t.n)
-B.Ib=s([0.2126,0.7152,0.0722],t.n)
+B.Ic=s([0.2126,0.7152,0.0722],t.n)
 B.Jx=s([0.01932141,0.11916382,0.95034478],t.n)
-B.HN=s([B.Iy,B.Ib,B.Jx],t.zg)
+B.HN=s([B.Iy,B.Ic,B.Jx],t.zg)
 B.oj=s([0,4,12,1,5,13,3,7,15],t.t)
 B.HQ=s([65533],t.t)
 B.Yk=new A.fF(0,1)
@@ -91560,28 +91560,37 @@ B.ff=new A.l3(3,"justify")
 B.aP=new A.l3(4,"start")
 B.ie=new A.l3(5,"end")
 B.I_=s([B.cc,B.e0,B.bI,B.ff,B.aP,B.ie],A.ap("x<l3>"))
-B.Ij=s([2,1.13276676],t.n)
+B.Ik=s([2,1.13276676],t.n)
 B.Hf=s([2.18349805,1.20311921],t.n)
 B.Je=s([2.33888662,1.28698796],t.n)
 B.Jg=s([2.48660575,1.36351941],t.n)
-B.I5=s([2.62226596,1.44717976],t.n)
-B.Ic=s([2.7514899,1.53385819],t.n)
+B.I6=s([2.62226596,1.44717976],t.n)
+B.Id=s([2.7514899,1.53385819],t.n)
 B.II=s([3.36298265,1.98288283],t.n)
 B.Io=s([4.08649929,2.23811846],t.n)
 B.IA=s([4.85481134,2.47563463],t.n)
-B.Ia=s([5.62945551,2.72948597],t.n)
-B.Ik=s([6.43023796,2.98020421],t.n)
-B.ok=s([B.Ij,B.Hf,B.Je,B.Jg,B.I5,B.Ic,B.II,B.Io,B.IA,B.Ia,B.Ik],t.zg)
-B.I3=s(["Arial"],t.s)
-B.I4=s([B.iR,B.iS],A.ap("x<wG>"))
-B.I7=s(["-apple-system","BlinkMacSystemFont"],t.s)
+B.Ib=s([5.62945551,2.72948597],t.n)
+B.Il=s([6.43023796,2.98020421],t.n)
+B.ok=s([B.Ik,B.Hf,B.Je,B.Jg,B.I6,B.Id,B.II,B.Io,B.IA,B.Ib,B.Il],t.zg)
+B.Jn=s(["Personal profile","Responsive website, app, window","Flutter development"],t.s)
+B.Cz=new A.k1("My Portfolio using flutter","A personal website presenting my profile and development information.",B.Jn,"lib/assets/myapp.png","https://github.com/moshinosaur/My_Portfolio_Using_Flutter/tree/main",null)
+B.Ii=s(["Product management","Orders and checkout","Payment management","SQL Server database integration"],t.s)
+B.Cy=new A.k1("Caf\xe9 Shop Management System","A collaborative desktop application developed with Kongka for managing caf\xe9 shop operations.",B.Ii,"lib/assets/cafe_management.png","https://github.com/kongka2212-lgtm/ProjectAssignment",null)
+B.Jm=s(["Database design","SQL queries","Data management"],t.s)
+B.Cx=new A.k1("Coffee Shop Database","A database project designed to organize coffee shop information.",B.Jm,"lib/assets/coffee_database.png","https://github.com/moshinosaur/coffee-shop-db",null)
+B.I3=s(["Object-oriented programming","Classes and objects","Java application development"],t.s)
+B.CA=new A.k1("Java OOP Project","An academic application developed to practice object-oriented programming.",B.I3,"lib/assets/java_project.png","https://github.com/moshinosaur/myproject",null)
+B.I1=s([B.Cz,B.Cy,B.Cx,B.CA],A.ap("x<k1>"))
+B.I4=s(["Arial"],t.s)
+B.I5=s([B.iR,B.iS],A.ap("x<wG>"))
+B.I8=s(["-apple-system","BlinkMacSystemFont"],t.s)
 B.ol=s(["BlinkMacSystemFont"],t.s)
-B.I9=s([18,15,10,12,15,18,15,12,12],t.n)
+B.Ia=s([18,15,10,12,15,18,15,12,12],t.n)
 B.be=new A.jG(0,"label")
 B.aX=new A.jG(1,"avatar")
 B.bV=new A.jG(2,"deleteIcon")
-B.Ie=s([B.be,B.aX,B.bV],A.ap("x<jG>"))
-B.If=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.If=s([B.be,B.aX,B.bV],A.ap("x<jG>"))
+B.Ig=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.aI=new A.em(0,"icon")
 B.aY=new A.em(1,"input")
 B.ad=new A.em(2,"label")
@@ -91593,7 +91602,7 @@ B.aQ=new A.em(7,"suffixIcon")
 B.bJ=new A.em(8,"helperError")
 B.bK=new A.em(9,"counter")
 B.cx=new A.em(10,"container")
-B.Im=s([B.aI,B.aY,B.ad,B.b5,B.b6,B.b7,B.a7,B.aQ,B.bJ,B.bK,B.cx],A.ap("x<em>"))
+B.In=s([B.aI,B.aY,B.ad,B.b5,B.b6,B.b7,B.a7,B.aQ,B.bJ,B.bK,B.cx],A.ap("x<em>"))
 B.JF=new A.oV("en",null,"US")
 B.om=s([B.JF],t.ss)
 B.on=s([0,41,61,101,131,181,251,301,360],t.n)
@@ -91604,15 +91613,6 @@ B.Y9=new A.lm(6,0.11)
 B.Y7=new A.lm(8,0.12)
 B.Y6=new A.lm(12,0.14)
 B.oo=s([B.Y5,B.Ya,B.Y8,B.Y9,B.Y7,B.Y6],A.ap("x<lm>"))
-B.Jn=s(["Personal profile","Responsive website, app, window","Flutter development"],t.s)
-B.Cz=new A.k1("My Portfolio using flutter","A personal website presenting my profile and development information.",B.Jn,"lib/assets/myapp.png","https://github.com/moshinosaur/MyInformation",null)
-B.Ih=s(["Product management","Orders and checkout","Payment management","SQL Server database integration"],t.s)
-B.Cy=new A.k1("Caf\xe9 Shop Management System","A collaborative desktop application developed with Kongka for managing caf\xe9 shop operations.",B.Ih,"lib/assets/cafe_management.png","https://github.com/kongka2212-lgtm/ProjectAssignment",null)
-B.Jm=s(["Database design","SQL queries","Data management"],t.s)
-B.Cx=new A.k1("Coffee Shop Database","A database project designed to organize coffee shop information.",B.Jm,"lib/assets/coffee_database.png","https://github.com/moshinosaur/coffee-shop-db",null)
-B.I2=s(["Object-oriented programming","Classes and objects","Java application development"],t.s)
-B.CA=new A.k1("Java OOP Project","An academic application developed to practice object-oriented programming.",B.I2,"lib/assets/java_project.png","https://github.com/moshinosaur/myproject",null)
-B.In=s([B.Cz,B.Cy,B.Cx,B.CA],A.ap("x<k1>"))
 B.op=s([0,21,51,121,151,191,271,321,360],t.n)
 B.Iv=s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0],t.n)
 B.AN=new A.If(2,"outer")
@@ -91680,8 +91680,8 @@ B.Jh=s([B.Bc],t.sq)
 B.eK=s([B.cB,B.cm,B.fs,B.ft,B.iQ],t.QP)
 B.HT=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.IX=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
-B.I8=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.Js=s([B.HT,B.IX,B.I8],t.zg)
+B.I9=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
+B.Js=s([B.HT,B.IX,B.I9],t.zg)
 B.Jt=s([45,95,45,20,45,90,45,45,45],t.n)
 B.Ju=s([120,120,20,45,20,15,20,120,120],t.n)
 B.dJ=new A.h4(0,"controlModifier")
@@ -92279,7 +92279,7 @@ B.IF=s([8589934850,8589934850,8589934851,null],t.Z)
 B.ut=new A.d9(["*",B.Ht,"+",B.Hu,"-",B.Hv,".",B.Hw,"/",B.Hx,"0",B.Hy,"1",B.Hz,"2",B.HB,"3",B.HD,"4",B.HE,"5",B.HF,"6",B.HG,"7",B.HH,"8",B.HI,"9",B.HK,"Alt",B.IC,"AltGraph",B.Hi,"ArrowDown",B.Hj,"ArrowLeft",B.Hk,"ArrowRight",B.Hl,"ArrowUp",B.Hm,"Clear",B.Hr,"Control",B.ID,"Delete",B.Hh,"End",B.Hn,"Enter",B.Hg,"Home",B.Ho,"Insert",B.Hs,"Meta",B.IE,"PageDown",B.Hp,"PageUp",B.Hq,"Shift",B.IF],A.ap("d9<q,U<r?>>"))
 B.HJ=s([B.oD,null,null,B.uh],t.L)
 B.Jc=s([B.kr,null,null,B.kz],t.L)
-B.Ii=s([B.ks,null,null,B.kA],t.L)
+B.Ij=s([B.ks,null,null,B.kA],t.L)
 B.IH=s([B.u5,null,null,B.cQ],t.L)
 B.H7=s([B.u6,null,null,B.ui],t.L)
 B.Jq=s([B.kt,null,null,B.hy],t.L)
@@ -92289,7 +92289,7 @@ B.Jw=s([B.u9,null,null,B.eV],t.L)
 B.Jk=s([B.ua,null,null,B.cS],t.L)
 B.HP=s([B.ub,null,null,B.kB],t.L)
 B.Hc=s([B.uc,null,null,B.cT],t.L)
-B.I1=s([B.ud,null,null,B.eW],t.L)
+B.I2=s([B.ud,null,null,B.eW],t.L)
 B.Jd=s([B.ue,null,null,B.cU],t.L)
 B.Jf=s([B.uf,null,null,B.eX],t.L)
 B.HU=s([B.eS,B.eS,B.hx,null],t.L)
@@ -92309,7 +92309,7 @@ B.HW=s([B.dH,B.dH,B.eT,null],t.L)
 B.Iu=s([B.eO,null,null,B.eV],t.L)
 B.IY=s([B.eP,null,null,B.eX],t.L)
 B.HX=s([B.cq,B.cq,B.cP,null],t.L)
-B.Ll=new A.d9(["*",B.HJ,"+",B.Jc,"-",B.Ii,".",B.IH,"/",B.H7,"0",B.Jq,"1",B.Jl,"2",B.HS,"3",B.Jw,"4",B.Jk,"5",B.HP,"6",B.Hc,"7",B.I1,"8",B.Jd,"9",B.Jf,"Alt",B.HU,"AltGraph",B.Jr,"ArrowDown",B.Ip,"ArrowLeft",B.Iq,"ArrowRight",B.Ir,"ArrowUp",B.Jv,"Clear",B.Ji,"Control",B.HV,"Delete",B.IR,"End",B.Is,"Enter",B.HO,"Home",B.It,"Insert",B.Jj,"Meta",B.HW,"PageDown",B.Iu,"PageUp",B.IY,"Shift",B.HX],A.ap("d9<q,U<f?>>"))
+B.Ll=new A.d9(["*",B.HJ,"+",B.Jc,"-",B.Ij,".",B.IH,"/",B.H7,"0",B.Jq,"1",B.Jl,"2",B.HS,"3",B.Jw,"4",B.Jk,"5",B.HP,"6",B.Hc,"7",B.I2,"8",B.Jd,"9",B.Jf,"Alt",B.HU,"AltGraph",B.Jr,"ArrowDown",B.Ip,"ArrowLeft",B.Iq,"ArrowRight",B.Ir,"ArrowUp",B.Jv,"Clear",B.Ji,"Control",B.HV,"Delete",B.IR,"End",B.Is,"Enter",B.HO,"Home",B.It,"Insert",B.Jj,"Meta",B.HW,"PageDown",B.Iu,"PageUp",B.IY,"Shift",B.HX],A.ap("d9<q,U<f?>>"))
 B.LV={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.uu=new A.bE(B.LV,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.LU={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
@@ -92741,8 +92741,8 @@ B.NA=new A.pv(3,"externalApplication")
 B.yk=new A.pv(4,"externalNonBrowserApplication")
 B.NB=new A.tO(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.DM=new A.z(1,0.5764705882352941,0.7725490196078432,0.9921568627450981,B.e)
-B.Ig=s([B.DM,B.cH],t.t_)
-B.NC=new A.my(B.P,0.5,B.d2,null,0,B.Ig,null,null)
+B.Ih=s([B.DM,B.cH],t.t_)
+B.NC=new A.my(B.P,0.5,B.d2,null,0,B.Ih,null,null)
 B.ND=new A.A7(null,null,null,null,null,null,null,null,null)
 B.yl=new A.aA(1,1)
 B.dV=new A.aA(2,2)
@@ -92801,8 +92801,8 @@ B.Fq=new A.at(24,20,24,20)
 B.mU=new A.z(1,0.11764705882352941,0.22745098039215686,0.5411764705882353,B.e)
 B.U_=new A.k(!0,B.mU,null,null,null,null,null,B.bh,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.RA=new A.dO("Kheng Khemrak",null,null,B.ap,null,null,null,null,null,null,B.U_)
-B.Id=s([B.RA],t.VO)
-B.RB=new A.dO("Designed & Developed by ",B.Id,null,B.ap,null,null,null,null,null,null,null)
+B.Ie=s([B.RA],t.VO)
+B.RB=new A.dO("Designed & Developed by ",B.Ie,null,B.ap,null,null,null,null,null,null,null)
 B.D1=new A.z(1,0.2,0.2549019607843137,0.3333333333333333,B.e)
 B.Sv=new A.k(!0,B.D1,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.W6=new A.d6(null,B.RB,B.Sv,B.bI,null,null,null,null,null,null)
